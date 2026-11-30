@@ -1,0 +1,13 @@
+{
+    "ID": "b6d3f0de-508a-465b-b7ae-a0203a63edb8",
+    "Name": "GitHub Projects Quick Access",
+    "Description": "多 GitHub 账号快速访问 GitHub Projects (v2)，支持 Chrome Profile 隔离 | Multi-account GitHub Projects (v2) quick access with Chrome Profile isolation",
+    "Author": "cangyan",
+    "Version": "0.1.5",
+    "Language": "python",
+    "Website": "https://github.com/cangyan/github-projects-quick-access",
+    "UrlDownload": "https://github.com/cangyan/github-projects-quick-access/releases/download/v0.1.5/GitHubProjectsQuickAccess-0.1.5.zip",
+    "UrlSourceCode": "https://github.com/cangyan/github-projects-quick-access/tree/v0.1.5",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/cangyan/github-projects-quick-access@v0.1.5/assets/favicon.ico",
+    "MinimumAppVersion": "2.0.0"
+}
