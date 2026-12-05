@@ -1,0 +1,12 @@
+{
+    "ID": "6B1D1B83-6C0E-4A64-9F1A-3C7A2B5E9D41",
+    "Name": "Convert",
+    "Description": "Convert units and currencies: 5 km in mi, 100 f c, 50 usd eur",
+    "Author": "Ali Naderi",
+    "Version": "1.0.0",
+    "Language": "csharp",
+    "Website": "https://digitalent.dev",
+    "UrlDownload": "https://github.com/naderi/flow-launcher-convert/releases/download/v1.0.0/Flow.Launcher.Plugin.Convert.zip",
+    "UrlSourceCode": "https://github.com/naderi/flow-launcher-convert",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/naderi/flow-launcher-convert@main/src/Images/icon.png"
+}
