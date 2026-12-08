@@ -1,0 +1,14 @@
+{
+    "ID": "8b6f3f0e4c1a4f6e9d5a7c2b1e0f4a93",
+    "Name": "Eagle Semantic Search",
+    "Description": "Find images in your Eagle library by describing them, or by example (es like <name>)",
+    "Author": "alexxhchen-nu",
+    "Version": "0.1.0",
+    "Language": "executable",
+    "Website": "https://github.com/alexxhchen-nu/eagle-embed",
+    "UrlDownload": "https://github.com/alexxhchen-nu/eagle-embed/releases/download/v0.1.0/eagle-embed-flow-plugin-0.1.0.zip",
+    "UrlSourceCode": "https://github.com/alexxhchen-nu/eagle-embed/tree/main/adapters/flow-launcher",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/alexxhchen-nu/eagle-embed@main/adapters/flow-launcher/Images/icon.png",
+    "DateAdded": "2026-12-07T22:31:53Z",
+    "LatestReleaseDate": "2026-12-07T22:18:29Z"
+}
