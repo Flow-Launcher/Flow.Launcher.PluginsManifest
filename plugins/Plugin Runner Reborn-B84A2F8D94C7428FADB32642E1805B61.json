@@ -3,11 +3,11 @@
   "Name": "Plugin Runner Reborn",
   "Description": "Custom command shortcuts, advanced arguments and multi-monitor window placement. Maintained by @lgg.",
   "Author": "lgg (@lgg)",
-  "Version": "3.0.2",
+  "Version": "3.0.3",
   "Language": "csharp",
   "Website": "https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn",
   "MinimumAppVersion": "2.1.4",
-  "UrlDownload": "https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/releases/download/v3.0.2/Flow.Launcher.Plugin.Runner.Reborn.zip",
+  "UrlDownload": "https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/releases/download/v3.0.3/Flow.Launcher.Plugin.Runner.Reborn.zip",
   "UrlSourceCode": "https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/tree/master",
   "IcoPath": "https://cdn.jsdelivr.net/gh/lgg/Flow.Launcher.Plugin.Runner.Reborn@master/Flow.Launcher.Plugin.Runner.Reborn/Images/reborn.png"
 }
