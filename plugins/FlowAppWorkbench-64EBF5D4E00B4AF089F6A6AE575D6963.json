@@ -1,0 +1,13 @@
+{
+  "ID": "64EBF5D4E00B4AF089F6A6AE575D6963",
+  "Name": "FlowAppWorkbench",
+  "Description": "Browse installed and portable Windows apps in a customizable grid with categories, favorites, and Pinyin search.",
+  "Author": "911Liam",
+  "Version": "0.6.18",
+  "Language": "csharp",
+  "Website": "https://github.com/911Liam/flow-workbench",
+  "UrlDownload": "https://github.com/911Liam/flow-workbench/releases/download/v0.6.18/FlowAppWorkbench-0.6.18-win-x64.zip",
+  "UrlSourceCode": "https://github.com/911Liam/flow-workbench/tree/main",
+  "IcoPath": "https://cdn.jsdelivr.net/gh/911Liam/flow-workbench@v0.6.18/workbench.png",
+  "MinimumAppVersion": "2.0.0"
+}
