@@ -1,0 +1,13 @@
+{
+    "ID": "3F5D562AD7224EAEBB6C68799DD73B8C",
+    "Name": "Giky Quote Planner",
+    "Description": "Estimate the number of complete media outputs that fit a recorded USD quote and budget reserve.",
+    "Author": "Giky API",
+    "Version": "0.1.0",
+    "Language": "python",
+    "Website": "https://gikyapi.com/",
+    "UrlDownload": "https://github.com/shisan12323/giky-quote-planner-flow-launcher/releases/download/v0.1.0/Giky.Quote.Planner.zip",
+    "UrlSourceCode": "https://github.com/shisan12323/giky-quote-planner-flow-launcher/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/shisan12323/giky-quote-planner-flow-launcher@1067252503f8c3a995a0443b9920910147722156/Images/quote.png",
+    "MinimumAppVersion": "2.0.0"
+}
