@@ -1,0 +1,13 @@
+{
+    "ID": "2638b3ea-73b2-4e3c-ba54-deec70730804",
+    "Name": "Spuntly",
+    "Description": "Create notes and search your Spuntly notes",
+    "Author": "Gruppo303",
+    "Version": "1.0.2",
+    "Language": "csharp",
+    "Website": "https://spuntly.com/?ref=flowlauncher",
+    "UrlDownload": "https://github.com/Gruppo303/spuntly-launchers/releases/download/v1.0.2/Flow.Launcher.Plugin.Spuntly.zip",
+    "UrlSourceCode": "https://github.com/Gruppo303/spuntly-launchers/tree/main/src/Flow.Launcher.Plugin.Spuntly",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/Gruppo303/spuntly-launchers@main/src/Flow.Launcher.Plugin.Spuntly/Images/spuntly.png",
+    "MinimumAppVersion": "2.0.0"
+}
