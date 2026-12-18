@@ -1,0 +1,12 @@
+{
+    "ID": "83FB179164F748C5A42826A4A97E8649",
+    "Name": "OpenVPN",
+    "Description": "Contrôle OpenVPN : connexion, déconnexion, reconnexion et pause, à partir de vos profils déjà enregistrés / Control OpenVPN: connect, disconnect, reconnect and pause, using your existing profiles",
+    "Author": "JulianosDeLaMancha",
+    "Version": "1.0.2",
+    "Language": "python",
+    "Website": "https://github.com/JulianosDeLaMancha/Flow.Launcher.Plugin.OpenVPN",
+    "UrlDownload": "https://github.com/JulianosDeLaMancha/Flow.Launcher.Plugin.OpenVPN/releases/download/v1.0.2/Flow.Launcher.Plugin.OpenVPN.zip",
+    "UrlSourceCode": "https://github.com/JulianosDeLaMancha/Flow.Launcher.Plugin.OpenVPN/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/JulianosDeLaMancha/Flow.Launcher.Plugin.OpenVPN@main/assets/icon.png"
+}
