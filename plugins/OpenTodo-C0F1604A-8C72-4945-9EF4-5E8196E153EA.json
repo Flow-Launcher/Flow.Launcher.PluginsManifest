@@ -1,0 +1,13 @@
+{
+    "ID": "C0F1604A-8C72-4945-9EF4-5E8196E153EA",
+    "Name": "OpenTodo",
+    "Description": "Add todos with OpenTodo's quick-add syntax, list, search, complete and edit them",
+    "Author": "mixmix99",
+    "Version": "26.1202.0",
+    "Language": "csharp",
+    "Website": "https://github.com/mixmix99/flow-launcher-open-todo",
+    "UrlDownload": "https://github.com/mixmix99/flow-launcher-open-todo/releases/download/v26.1202.0/Flow.Launcher.Plugin.OpenTodo.zip",
+    "UrlSourceCode": "https://github.com/mixmix99/flow-launcher-open-todo/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/mixmix99/flow-launcher-open-todo@main/Flow.Launcher.Plugin.OpenTodo/Images/icon.png",
+    "MinimumAppVersion": "2.0.0"
+}
