@@ -1,0 +1,12 @@
+{
+  "ID": "90C7086C-3BE5-45FE-A411-C6AF0CEBC201",
+  "Name": "GlazeWM",
+  "Description": "Search, bring and focus windows, switch workspaces, look up GlazeWM shortcuts, and stop number shortcuts clashing with Flow.",
+  "Author": "AtumCor",
+  "Version": "1.2.0",
+  "Language": "python",
+  "Website": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM",
+  "UrlDownload": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/releases/download/v1.2.0/Flow.Launcher.Plugin.GlazeWM.zip",
+  "UrlSourceCode": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/tree/main",
+  "IcoPath": "https://cdn.jsdelivr.net/gh/AtumCor/Flow.Launcher.Plugin.GlazeWM@main/icon.png"
+}
