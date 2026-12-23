@@ -1,0 +1,12 @@
+{
+    "ID": "6F4C2B7E9A1D4C8FB3E5D7A9C1F2E4B6",
+    "Name": "Quick Open",
+    "Description": "Quick launch apps, folders and websites by custom aliases and pinyin initials",
+    "Author": "kk",
+    "Version": "1.0.0",
+    "Language": "csharp",
+    "Website": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen",
+    "UrlDownload": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen/releases/download/v1.0.0/QuickOpen-1.0.0.zip",
+    "UrlSourceCode": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen@master/src/Flow.Launcher.Plugin.QuickOpen/Images/app.png"
+}
