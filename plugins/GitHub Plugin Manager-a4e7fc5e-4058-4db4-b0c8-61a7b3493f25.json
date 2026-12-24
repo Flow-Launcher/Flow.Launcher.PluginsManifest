@@ -1,0 +1,13 @@
+{
+    "ID": "a4e7fc5e-4058-4db4-b0c8-61a7b3493f25",
+    "Name": "GitHub Plugin Manager",
+    "Description": "Manage GitHub and Store plugins, portable setup profiles and selected settings across Flow Launcher installations.",
+    "Author": "lgg",
+    "Version": "1.5.3",
+    "Language": "csharp",
+    "Website": "https://github.com/lgg/Flow.Launcher.Plugin.GitHubPluginManager",
+    "UrlDownload": "https://github.com/lgg/Flow.Launcher.Plugin.GitHubPluginManager/releases/download/v1.5.3/Flow.Launcher.Plugin.GitHubPluginManager.zip",
+    "UrlSourceCode": "https://github.com/lgg/Flow.Launcher.Plugin.GitHubPluginManager",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/lgg/Flow.Launcher.Plugin.GitHubPluginManager@master/src/Plugin/Images/icon.png",
+    "MinimumAppVersion": "2.1.0"
+}
