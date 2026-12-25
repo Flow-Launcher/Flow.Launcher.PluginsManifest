@@ -1,0 +1,12 @@
+{
+    "ID": "83260305-63ca-47ab-8ea6-bf974a36eb3a",
+    "Name": "Yap Dictation",
+    "Description": "Search and copy your offline Yap voice dictations on Windows, open Yap, or launch offline audio transcription.",
+    "Author": "Yap",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://yapapp.cc/windows",
+    "UrlDownload": "https://github.com/founden-bot/yap-flow-launcher/releases/download/v1.0.0/Yap.Dictation-1.0.0.zip",
+    "UrlSourceCode": "https://github.com/founden-bot/yap-flow-launcher/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/founden-bot/yap-flow-launcher@main/Images/app.png"
+}
