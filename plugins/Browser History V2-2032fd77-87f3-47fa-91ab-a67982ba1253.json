@@ -3,13 +3,13 @@
     "Name": "Browser History V2",
     "Description": "Search your internet browsing history across multiple browsers",
     "Author": "Fahim Ahmed",
-    "Version": "1.8.1",
+    "Version": "1.9.0",
     "Language": "python",
     "Website": "https://github.com/fahim-ahmed05/browser-history-v2",
-    "UrlDownload": "https://github.com/fahim-ahmed05/browser-history-v2/releases/download/v1.8.1/browser-history-v2.zip",
+    "UrlDownload": "https://github.com/fahim-ahmed05/browser-history-v2/releases/download/v1.9.0/browser-history-v2.zip",
     "UrlSourceCode": "https://github.com/fahim-ahmed05/browser-history-v2/tree/main",
     "IcoPath": "https://cdn.jsdelivr.net/gh/fahim-ahmed05/browser-history-v2@main/icon.png",
-    "LatestReleaseDate": "2026-11-09T11:02:33Z",
+    "LatestReleaseDate": "2026-12-24T10:46:44Z",
     "Tested": true,
     "DateAdded": "2026-04-24T13:48:07Z"
 }
