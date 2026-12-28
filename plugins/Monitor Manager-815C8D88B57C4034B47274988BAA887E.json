@@ -1,0 +1,13 @@
+{
+    "ID": "815C8D88B57C4034B47274988BAA887E",
+    "Name": "Monitor Manager",
+    "Description": "Show the desktop on one monitor, gather windows on a chosen display for remote access, and restore the layout.",
+    "Author": "MysteriousmanA",
+    "Version": "0.3.1",
+    "Language": "csharp",
+    "Website": "https://github.com/MysteriousmanA/Flow.Launcher.Plugin.MonitorManager",
+    "MinimumAppVersion": "2.1.4",
+    "UrlDownload": "https://github.com/MysteriousmanA/Flow.Launcher.Plugin.MonitorManager/releases/download/v0.3.1/MonitorManager-0.3.1.zip",
+    "UrlSourceCode": "https://github.com/MysteriousmanA/Flow.Launcher.Plugin.MonitorManager/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/MysteriousmanA/Flow.Launcher.Plugin.MonitorManager@main/src/monitor.png"
+}
