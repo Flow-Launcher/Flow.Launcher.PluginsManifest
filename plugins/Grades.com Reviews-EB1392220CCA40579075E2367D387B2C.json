@@ -1,0 +1,12 @@
+{
+    "ID": "EB1392220CCA40579075E2367D387B2C",
+    "Name": "Grades.com Reviews",
+    "Description": "See the star rating, review count and reviews that need a reply for each of your businesses on Grades.com. Type to filter, Enter opens the reviews. Read-only.",
+    "Author": "Grades.com",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews",
+    "UrlDownload": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/releases/download/v1.0.0/Flow.Launcher.Plugin.GradesReviews.zip",
+    "UrlSourceCode": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/smart-sites/Flow.Launcher.Plugin.GradesReviews@main/Images/icon.png"
+}
