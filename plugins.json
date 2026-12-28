@@ -1063,7 +1063,9 @@
         "UrlDownload": "https://github.com/mixmix99/flow-launcher-open-todo/releases/download/v26.1202.0/Flow.Launcher.Plugin.OpenTodo.zip",
         "UrlSourceCode": "https://github.com/mixmix99/flow-launcher-open-todo/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/mixmix99/flow-launcher-open-todo@main/Flow.Launcher.Plugin.OpenTodo/Images/icon.png",
-        "MinimumAppVersion": "2.0.0"
+        "MinimumAppVersion": "2.0.0",
+        "DateAdded": "2026-12-28T11:00:39Z",
+        "LatestReleaseDate": "2026-12-02T19:46:40Z"
     },
     {
         "ID": "2D0AFF97E5A445E3BEDD1081B811075A",
@@ -4826,7 +4828,9 @@
         "UrlDownload": "https://github.com/assetfeed/flow-launcher-assetfeed/releases/download/v1.0.1/Flow.Launcher.Plugin.AssetFeed.zip",
         "UrlSourceCode": "https://github.com/assetfeed/flow-launcher-assetfeed/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/assetfeed/flow-launcher-assetfeed@main/Images/app.png",
-        "LatestReleaseDate": "2026-12-01T00:20:48Z"
+        "LatestReleaseDate": "2026-12-01T00:20:48Z",
+        "Tested": true,
+        "DateAdded": "2026-12-28T11:00:40Z"
     },
     {
         "ID": "3ce56a9aa2ad4ba1ab1113f012e4c31c",
