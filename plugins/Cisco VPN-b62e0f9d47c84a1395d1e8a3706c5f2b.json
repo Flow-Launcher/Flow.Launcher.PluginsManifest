@@ -8,5 +8,6 @@
     "Website": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN",
     "UrlDownload": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN/releases/download/v1.1.0/Flow.Launcher.Plugin.CiscoVPN.zip",
     "UrlSourceCode": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN/tree/master",
-    "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.CiscoVPN@master/Flow.Launcher.Plugin.CiscoVPN/Images/cisco.png"
+    "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.CiscoVPN@master/Flow.Launcher.Plugin.CiscoVPN/Images/cisco.png",
+    "LatestReleaseDate": "2026-12-29T18:30:57Z"
 }
