@@ -9,5 +9,7 @@
     "UrlDownload": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/releases/download/v1.0.0/Flow.Launcher.Plugin.GradesReviews.zip",
     "UrlSourceCode": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/tree/main",
     "IcoPath": "https://cdn.jsdelivr.net/gh/smart-sites/Flow.Launcher.Plugin.GradesReviews@main/Images/icon.png",
-    "LatestReleaseDate": "2026-12-28T11:38:30Z"
+    "LatestReleaseDate": "2026-12-28T11:38:30Z",
+    "Tested": true,
+    "DateAdded": "2026-12-30T13:54:26Z"
 }
