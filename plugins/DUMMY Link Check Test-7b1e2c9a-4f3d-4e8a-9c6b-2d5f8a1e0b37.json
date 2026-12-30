@@ -1,0 +1,15 @@
+{
+    "ID": "7b1e2c9a-4f3d-4e8a-9c6b-2d5f8a1e0b37",
+    "Name": "DUMMY Link Check Test",
+    "Description": "Temporary dummy plugin to test the link checker on this PR. Remove before merge.",
+    "Author": "Dummy",
+    "Version": "0.0.0",
+    "Language": "python",
+    "Website": "https://accentletters.wiki/",
+    "UrlDownload": "https://github.com/roshanti1/flow-launcher-accent-letters/releases/download/v1.0.0/Accent.Letters-1.0.0.zip",
+    "UrlSourceCode": "https://github.com/roshanti1/flow-launcher-accent-letters/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/roshanti1/flow-launcher-accent-letters@main/Images/app.png",
+    "Tested": false,
+    "DateAdded": "2026-12-30T10:00:00Z",
+    "LatestReleaseDate": "2026-09-26T12:37:24Z"
+}
