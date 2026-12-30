@@ -1,2 +1,0 @@
-# False positives: these open in a browser but reject the link checker.
-^https://accentletters\.wiki/?$
