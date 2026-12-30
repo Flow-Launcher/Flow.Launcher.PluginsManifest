@@ -38,7 +38,8 @@
         "UrlDownload": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN/releases/download/v1.1.0/Flow.Launcher.Plugin.CiscoVPN.zip",
         "UrlSourceCode": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN/tree/master",
         "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.CiscoVPN@master/Flow.Launcher.Plugin.CiscoVPN/Images/cisco.png",
-        "LatestReleaseDate": "2026-12-29T18:30:57Z"
+        "LatestReleaseDate": "2026-12-29T18:30:57Z",
+        "DateAdded": "2026-12-30T13:54:26Z"
     },
     {
         "ID": "7C4B0B56EA2A4B55A2E4F62049BDBF18",
@@ -3586,7 +3587,9 @@
         "UrlDownload": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/releases/download/v1.0.0/Flow.Launcher.Plugin.GradesReviews.zip",
         "UrlSourceCode": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/smart-sites/Flow.Launcher.Plugin.GradesReviews@main/Images/icon.png",
-        "LatestReleaseDate": "2026-12-28T11:38:30Z"
+        "LatestReleaseDate": "2026-12-28T11:38:30Z",
+        "Tested": true,
+        "DateAdded": "2026-12-30T13:54:26Z"
     },
     {
         "ID": "3C62514E3C8644D583E3F12202F11161",
@@ -4088,7 +4091,8 @@
         "UrlDownload": "https://github.com/flooxo/Flow.Launcher.Plugin.EduVPN/releases/download/v1.0.0/Flow.Launcher.Plugin.EduVPN.zip",
         "UrlSourceCode": "https://github.com/flooxo/Flow.Launcher.Plugin.EduVPN/tree/master",
         "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.EduVPN@master/Flow.Launcher.Plugin.EduVPN/Images/eduvpn.png",
-        "LatestReleaseDate": "2026-12-29T18:31:11Z"
+        "LatestReleaseDate": "2026-12-29T18:31:11Z",
+        "DateAdded": "2026-12-30T13:54:26Z"
     },
     {
         "ID": "cb95613a-626f-4153-9c21-b1f7ea3bcf37",
