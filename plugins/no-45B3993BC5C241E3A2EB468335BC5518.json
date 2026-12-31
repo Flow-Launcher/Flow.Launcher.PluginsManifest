@@ -1,0 +1,12 @@
+{
+  "ID": "45B3993BC5C241E3A2EB468335BC5518",
+  "Name": "no",
+  "Description": "Post a single line of text to Nostr",
+  "Author": "tbzsantaroh",
+  "Version": "0.1.4",
+  "Language": "csharp",
+  "Website": "https://github.com/tbzsantaroh/nostr-post-flow",
+  "UrlDownload": "https://github.com/tbzsantaroh/nostr-post-flow/releases/download/v0.1.4/Flow.Launcher.Plugin.NostrPost-0.1.4.zip",
+  "UrlSourceCode": "https://github.com/tbzsantaroh/nostr-post-flow",
+  "IcoPath": "https://cdn.jsdelivr.net/gh/tbzsantaroh/nostr-post-flow@main/Flow.Launcher.Plugin.NostrPost/Images/icon.png"
+}
