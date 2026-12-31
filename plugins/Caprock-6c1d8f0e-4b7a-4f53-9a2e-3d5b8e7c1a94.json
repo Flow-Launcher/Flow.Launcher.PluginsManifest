@@ -3,10 +3,10 @@
     "Name": "Caprock",
     "Description": "Shows your coding agents' usage from `caprock report`",
     "Author": "dspv",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Language": "python",
     "Website": "https://caprock.dev/?ref=flowlauncher",
     "IcoPath": "https://cdn.jsdelivr.net/gh/dspv/caprock-flowlauncher-plugin@main/Images/app.png",
     "UrlSourceCode": "https://github.com/dspv/caprock-flowlauncher-plugin",
-    "UrlDownload": "https://github.com/dspv/caprock-flowlauncher-plugin/releases/download/v1.0.0/Flow.Launcher.Plugin.Caprock.zip"
+    "UrlDownload": "https://github.com/dspv/caprock-flowlauncher-plugin/releases/download/v1.0.1/Flow.Launcher.Plugin.Caprock.zip"
 }
