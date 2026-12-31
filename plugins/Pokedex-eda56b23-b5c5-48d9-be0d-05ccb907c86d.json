@@ -3,14 +3,14 @@
     "Name": "Pokedex",
     "Description": "Search Pokemon, type matchups, moves, abilities, items, and natures",
     "Author": "Kr0issant (originally by Galedrim)",
-    "Version": "3.0.0",
+    "Version": "3.1.1",
     "Language": "python_v2",
     "MinimumAppVersion": "2.0.0",
     "Website": "https://github.com/Kr0issant/Flow.Launcher.Plugin.Pokedex",
-    "UrlDownload": "https://github.com/Kr0issant/Flow.Launcher.Plugin.Pokedex/releases/download/v3.0.0/Flow.Launcher.Plugin.Pokedex.zip",
+    "UrlDownload": "https://github.com/Kr0issant/Flow.Launcher.Plugin.Pokedex/releases/download/v3.1.1/Flow.Launcher.Plugin.Pokedex.zip",
     "UrlSourceCode": "https://github.com/Kr0issant/Flow.Launcher.Plugin.Pokedex/tree/main",
     "IcoPath": "https://cdn.jsdelivr.net/gh/Kr0issant/Flow.Launcher.Plugin.Pokedex@main/Images/app.png",
     "Tested": true,
     "DateAdded": "2024-03-08T10:42:47Z",
-    "LatestReleaseDate": "2026-12-29T05:47:17Z"
+    "LatestReleaseDate": "2026-12-31T20:32:07Z"
 }
