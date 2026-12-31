@@ -1,0 +1,12 @@
+{
+    "ID": "8c3e7b41-4d29-4a8e-9b1f-6e2a5c8d3f10",
+    "Name": "Slashtype",
+    "Description": "Search and expand /keyword text snippets from Flow Launcher with optional cross-device cloud sync",
+    "Author": "Slashtype",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://slashtype.co/flow-launcher",
+    "UrlDownload": "https://github.com/founden-bot/slashtype-flow-launcher/releases/download/v1.0.0/Slashtype.zip",
+    "UrlSourceCode": "https://github.com/founden-bot/slashtype-flow-launcher/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/founden-bot/slashtype-flow-launcher@main/Images/app.png"
+}
