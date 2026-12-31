@@ -9,5 +9,7 @@
     "IcoPath": "https://cdn.jsdelivr.net/gh/dspv/caprock-flowlauncher-plugin@main/Images/app.png",
     "UrlSourceCode": "https://github.com/dspv/caprock-flowlauncher-plugin",
     "UrlDownload": "https://github.com/dspv/caprock-flowlauncher-plugin/releases/download/v1.0.2/Flow.Launcher.Plugin.Caprock.zip",
-    "LatestReleaseDate": "2026-12-31T11:14:45Z"
+    "LatestReleaseDate": "2026-12-31T11:14:45Z",
+    "Tested": true,
+    "DateAdded": "2026-12-31T14:08:12Z"
 }
