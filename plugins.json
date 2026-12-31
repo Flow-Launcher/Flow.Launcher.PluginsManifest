@@ -28,6 +28,20 @@
         "DateAdded": "2026-04-24T13:48:07Z"
     },
     {
+        "ID": "b62e0f9d47c84a1395d1e8a3706c5f2b",
+        "Name": "Cisco VPN",
+        "Description": "Connect or disconnect Cisco AnyConnect / Secure Client",
+        "Author": "flooxo",
+        "Version": "1.1.0",
+        "Language": "csharp",
+        "Website": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN",
+        "UrlDownload": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN/releases/download/v1.1.0/Flow.Launcher.Plugin.CiscoVPN.zip",
+        "UrlSourceCode": "https://github.com/flooxo/Flow.Launcher.Plugin.CiscoVPN/tree/master",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.CiscoVPN@master/Flow.Launcher.Plugin.CiscoVPN/Images/cisco.png",
+        "LatestReleaseDate": "2026-12-29T18:30:57Z",
+        "DateAdded": "2026-12-30T13:54:26Z"
+    },
+    {
         "ID": "7C4B0B56EA2A4B55A2E4F62049BDBF18",
         "Name": "Flow-Picker",
         "Description": "Pick the color under your cursor and copy it instantly.",
@@ -176,15 +190,15 @@
         "Name": "WinsFlow",
         "Description": "Plugin to control your windows",
         "Author": "Ahmed ElSaeed",
-        "Version": "1.0.0",
+        "Version": "1.1.0",
         "Language": "python",
         "Website": "https://github.com/asmpro7/WinsFlow",
-        "UrlDownload": "https://github.com/asmpro7/WinsFlow/releases/download/v1.0.0/WinsFlow.zip",
+        "UrlDownload": "https://github.com/asmpro7/WinsFlow/releases/download/v1.1.0/WinsFlow.zip",
         "UrlSourceCode": "https://github.com/asmpro7/WinsFlow",
         "IcoPath": "https://cdn.jsdelivr.net/gh/asmpro7/WinsFlow@main/Images/app.png",
         "Tested": true,
         "DateAdded": "2023-05-21T00:50:52Z",
-        "LatestReleaseDate": "2023-05-20T21:26:54Z"
+        "LatestReleaseDate": "2026-12-27T14:27:06Z"
     },
     {
         "ID": "B8F83948-083D-469D-89DF-3A570F7BF975",
@@ -671,14 +685,14 @@
         "Name": "GamesLauncher",
         "Description": "Search and launch games from multiple platforms like Steam, Epic Games, Xbox etc.",
         "Author": "KrystianLesniak",
-        "Version": "1.10.0",
+        "Version": "1.11.0",
         "Language": "csharp",
         "Website": "https://github.com/KrystianLesniak/Flow.Launcher.Plugin.GamesLauncher",
-        "UrlDownload": "https://github.com/KrystianLesniak/Flow.Launcher.Plugin.GamesLauncher/releases/download/v1.10.0/GamesLauncher.zip",
+        "UrlDownload": "https://github.com/KrystianLesniak/Flow.Launcher.Plugin.GamesLauncher/releases/download/v1.11.0/GamesLauncher.zip",
         "UrlSourceCode": "https://github.com/KrystianLesniak/Flow.Launcher.Plugin.GamesLauncher/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/KrystianLesniak/Flow.Launcher.Plugin.GamesLauncher@main/Flow.Launcher.Plugin.GamesLauncher/icon.png",
         "DateAdded": "2023-08-25T07:12:31Z",
-        "LatestReleaseDate": "2026-11-16T18:41:28Z"
+        "LatestReleaseDate": "2026-12-26T10:37:26Z"
     },
     {
         "ID": "d429a0ef-94e5-4ba6-8eba-b4dd0e69dc48",
@@ -746,7 +760,7 @@
         "Language": "csharp",
         "Website": "https://github.com/Hary309/Flow.Launcher.Plugin.FlowTrumpet",
         "IcoPath": "https://cdn.jsdelivr.net/gh/Hary309/Flow.Launcher.Plugin.FlowTrumpet@main/Flow.Launcher.Plugin.FlowTrumpet/Images/app.png",
-        "UrlDownload": "https://github.com/Hary309/Flow.Launcher.Plugin.FlowTrumpet/releases/download/v1.1.0/Flow.Launcher.Plugin.FlowTrumpet-1.1.0.zip",
+        "UrlDownload": "https://github.com/piotr-krupa/Flow.Launcher.Plugin.FlowTrumpet/releases/download/v1.1.0/Flow.Launcher.Plugin.FlowTrumpet-1.1.0.zip",
         "UrlSourceCode": "https://github.com/Hary309/Flow.Launcher.Plugin.FlowTrumpet",
         "LatestReleaseDate": "2024-12-10T22:42:46Z",
         "DateAdded": "2024-09-24T01:38:41Z"
@@ -1053,6 +1067,21 @@
         "DateAdded": "2026-01-23T04:06:45Z"
     },
     {
+        "ID": "C0F1604A-8C72-4945-9EF4-5E8196E153EA",
+        "Name": "OpenTodo",
+        "Description": "Add todos with OpenTodo's quick-add syntax, list, search, complete and edit them",
+        "Author": "mixmix99",
+        "Version": "26.1202.0",
+        "Language": "csharp",
+        "Website": "https://github.com/mixmix99/flow-launcher-open-todo",
+        "UrlDownload": "https://github.com/mixmix99/flow-launcher-open-todo/releases/download/v26.1202.0/Flow.Launcher.Plugin.OpenTodo.zip",
+        "UrlSourceCode": "https://github.com/mixmix99/flow-launcher-open-todo/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/mixmix99/flow-launcher-open-todo@main/Flow.Launcher.Plugin.OpenTodo/Images/icon.png",
+        "MinimumAppVersion": "2.0.0",
+        "DateAdded": "2026-12-28T11:00:39Z",
+        "LatestReleaseDate": "2026-12-02T19:46:40Z"
+    },
+    {
         "ID": "2D0AFF97E5A445E3BEDD1081B811075A",
         "Name": "FlowTamer",
         "Description": "Use Browser Tamer picker with Flow Launcher",
@@ -1206,13 +1235,13 @@
         "Name": "Browser History V2",
         "Description": "Search your internet browsing history across multiple browsers",
         "Author": "Fahim Ahmed",
-        "Version": "1.8.1",
+        "Version": "1.9.1",
         "Language": "python",
         "Website": "https://github.com/fahim-ahmed05/browser-history-v2",
-        "UrlDownload": "https://github.com/fahim-ahmed05/browser-history-v2/releases/download/v1.8.1/browser-history-v2.zip",
+        "UrlDownload": "https://github.com/fahim-ahmed05/browser-history-v2/releases/download/v1.9.1/browser-history-v2.zip",
         "UrlSourceCode": "https://github.com/fahim-ahmed05/browser-history-v2/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/fahim-ahmed05/browser-history-v2@main/icon.png",
-        "LatestReleaseDate": "2026-11-09T11:02:33Z",
+        "LatestReleaseDate": "2026-12-27T18:35:50Z",
         "Tested": true,
         "DateAdded": "2026-04-24T13:48:07Z"
     },
@@ -2161,13 +2190,13 @@
         "Name": "Zed Workspaces",
         "Description": "Allows search for Zed workspaces: local, WSL, and SSH remote.",
         "Author": "Shubham Bhatnagar",
-        "Version": "2.0.1",
+        "Version": "2.0.2",
         "Language": "csharp",
         "Website": "https://github.com/shubhambhatnag/zed-flow-extension",
-        "UrlDownload": "https://github.com/shubhambhatnag/zed-flow-extension/releases/download/v2.0.1/Flow.Launcher.Plugin.ZedWorkspaces.zip",
+        "UrlDownload": "https://github.com/shubhambhatnag/zed-flow-extension/releases/download/v2.0.2/Flow.Launcher.Plugin.ZedWorkspaces.zip",
         "UrlSourceCode": "https://github.com/shubhambhatnag/zed-flow-extension/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/shubhambhatnag/zed-flow-extension/assets/zed.png",
-        "LatestReleaseDate": "2026-12-09T00:51:45Z",
+        "LatestReleaseDate": "2026-12-27T19:38:15Z",
         "Tested": true,
         "DateAdded": "2025-12-09T01:58:17Z",
         "MinimumAppVersion": "2.0.0"
@@ -3548,6 +3577,21 @@
         "DateAdded": "2025-01-27T01:38:33Z"
     },
     {
+        "ID": "EB1392220CCA40579075E2367D387B2C",
+        "Name": "Grades.com Reviews",
+        "Description": "See the star rating, review count and reviews that need a reply for each of your businesses on Grades.com. Type to filter, Enter opens the reviews. Read-only.",
+        "Author": "Grades.com",
+        "Version": "1.0.0",
+        "Language": "python",
+        "Website": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews",
+        "UrlDownload": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/releases/download/v1.0.0/Flow.Launcher.Plugin.GradesReviews.zip",
+        "UrlSourceCode": "https://github.com/smart-sites/Flow.Launcher.Plugin.GradesReviews/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/smart-sites/Flow.Launcher.Plugin.GradesReviews@main/Images/icon.png",
+        "LatestReleaseDate": "2026-12-28T11:38:30Z",
+        "Tested": true,
+        "DateAdded": "2026-12-30T13:54:26Z"
+    },
+    {
         "ID": "3C62514E3C8644D583E3F12202F11161",
         "Name": "nexusmods-search",
         "Description": "Search nexusmods.com",
@@ -3984,14 +4028,14 @@
         "Name": "WireGuard",
         "Description": "Connect to VPN via WireGuard interfaces",
         "Author": "flooxo",
-        "Version": "1.0.2",
+        "Version": "1.1.0",
         "Language": "csharp",
         "Website": "https://github.com/flooxo/Flow.Plugin.WireGuard",
-        "UrlDownload": "https://github.com/flooxo/Flow.Lancher.Plugin.WireGuard/releases/download/v1.0.2/Flow.Launcher.Plugin.WireGuard.zip",
+        "UrlDownload": "https://github.com/flooxo/Flow.Lancher.Plugin.WireGuard/releases/download/v1.1.0/Flow.Launcher.Plugin.WireGuard.zip",
         "UrlSourceCode": "https://github.com/flooxo/Flow.Lancher.Plugin.WireGuard/tree/master",
         "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Lancher.Plugin.WireGuard@master/Flow.Launcher.Plugin.WireGuard/Images/wireguard.png",
         "DateAdded": "2023-12-16T06:53:53Z",
-        "LatestReleaseDate": "2024-01-09T22:49:29Z"
+        "LatestReleaseDate": "2026-12-29T18:27:06Z"
     },
     {
         "ID": "DE7F9362E1104345987F60C19543EF06",
@@ -4035,6 +4079,20 @@
         "Tested": true,
         "DateAdded": "2026-10-18T10:41:25Z",
         "LatestReleaseDate": "2026-09-26T12:37:24Z"
+    },
+    {
+        "ID": "e05b7c3a91f24d6888a2c6f41d7e9b30",
+        "Name": "eduVPN",
+        "Description": "Connect, switch or disconnect eduVPN profiles",
+        "Author": "flooxo",
+        "Version": "1.0.0",
+        "Language": "csharp",
+        "Website": "https://github.com/flooxo/Flow.Launcher.Plugin.EduVPN",
+        "UrlDownload": "https://github.com/flooxo/Flow.Launcher.Plugin.EduVPN/releases/download/v1.0.0/Flow.Launcher.Plugin.EduVPN.zip",
+        "UrlSourceCode": "https://github.com/flooxo/Flow.Launcher.Plugin.EduVPN/tree/master",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.EduVPN@master/Flow.Launcher.Plugin.EduVPN/Images/eduvpn.png",
+        "LatestReleaseDate": "2026-12-29T18:31:11Z",
+        "DateAdded": "2026-12-30T13:54:26Z"
     },
     {
         "ID": "cb95613a-626f-4153-9c21-b1f7ea3bcf37",
@@ -4099,13 +4157,13 @@
         "Name": "App Audio Manager",
         "Description": "Control the volume and mute state of individual applications directly from Flow Launcher",
         "Author": "DavidGBrett",
-        "Version": "1.1.1",
+        "Version": "1.2.0",
         "Language": "csharp",
         "Website": "https://github.com/DavidGBrett/Flow.Launcher.Plugin.AppAudioManager",
-        "UrlDownload": "https://github.com/DavidGBrett/Flow.Launcher.Plugin.AppAudioManager/releases/download/v1.1.1/Flow.Launcher.Plugin.AppAudioManager-v1.1.1.zip",
+        "UrlDownload": "https://github.com/DavidGBrett/Flow.Launcher.Plugin.AppAudioManager/releases/download/v1.2.0/Flow.Launcher.Plugin.AppAudioManager-v1.2.0.zip",
         "UrlSourceCode": "https://github.com/DavidGBrett/Flow.Launcher.Plugin.AppAudioManager/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/DavidGBrett/Flow.Launcher.Plugin.AppAudioManager@main/Flow.Launcher.Plugin.AppAudioManager/Assets/PluginIcon.png",
-        "LatestReleaseDate": "2026-03-16T11:59:26Z",
+        "LatestReleaseDate": "2026-12-19T17:24:05Z",
         "DateAdded": "2026-01-23T06:42:00Z"
     },
     {
@@ -4136,6 +4194,19 @@
         "Tested": true,
         "LatestReleaseDate": "2026-11-17T22:10:59Z",
         "DateAdded": "2022-10-08T16:26:57Z"
+    },
+    {
+        "ID": "3ca1b51f-0ddb-490a-a96c-6e808fb7828d",
+        "Name": "Automatio",
+        "Description": "Give a task to an AI agent, search the web and copy web pages as Markdown",
+        "Author": "Automatio",
+        "Version": "1.0.0",
+        "Language": "python",
+        "Website": "https://github.com/automatio-co/automatio-flow-launcher",
+        "UrlDownload": "https://github.com/automatio-co/automatio-flow-launcher/releases/download/v1.0.0/Flow.Launcher.Plugin.Automatio.zip",
+        "UrlSourceCode": "https://github.com/automatio-co/automatio-flow-launcher/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/automatio-co/automatio-flow-launcher@main/Images/app.png",
+        "LatestReleaseDate": "2026-12-30T07:10:41Z"
     },
     {
         "ID": "e375c983-bdea-4b5f-9325-ea71e44c1a08",
@@ -4677,13 +4748,13 @@
         "Name": "HLTB Search",
         "Description": "Search HowLongToBeat game completion times",
         "Author": "NikRush",
-        "Version": "1.0.0",
+        "Version": "1.0.2",
         "Language": "python",
         "Website": "https://github.com/NikRushGH/HLTB-Search-Flow",
-        "UrlDownload": "https://github.com/NikRushGH/HLTB-Search-Flow/releases/download/v1.0.0/HLTB-Search-v1.0.0.zip",
+        "UrlDownload": "https://github.com/NikRushGH/HLTB-Search-Flow/releases/download/v1.0.2/HLTB-Search-v1.0.2.zip",
         "UrlSourceCode": "https://github.com/NikRushGH/HLTB-Search-Flow/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/NikRushGH/HLTB-Search-Flow@main/Images/icon.png",
-        "LatestReleaseDate": "2026-11-20T14:14:35Z",
+        "LatestReleaseDate": "2026-12-28T12:53:08Z",
         "Tested": true,
         "DateAdded": "2026-11-22T19:15:39Z"
     },
@@ -4747,17 +4818,18 @@
     {
         "ID": "b9aaddfa36a948f384b31b5fb6186861",
         "Name": "Spell Checker",
-        "Description": "Checks the spelling of the given text and provides suggestions for corrections.",
+        "Description": "Checks spelling and provides instant offline definitions or Wikipedia summaries.",
         "Author": "rakesh-karmaker",
-        "Version": "1.1.0",
-        "Language": "python",
+        "Version": "2.0.1",
+        "Language": "python_v2",
         "Website": "https://github.com/rakesh-karmaker/Flow.Launcher.Plugin.SpellChecker",
-        "UrlDownload": "https://github.com/rakesh-karmaker/Flow.Launcher.Plugin.SpellChecker/releases/download/v1.1.0/Flow.Launcher.Plugin.SpellChecker.zip",
+        "UrlDownload": "https://github.com/rakesh-karmaker/Flow.Launcher.Plugin.SpellChecker/releases/download/v2.0.1/Flow.Launcher.Plugin.SpellChecker.zip",
         "UrlSourceCode": "https://github.com/rakesh-karmaker/Flow.Launcher.Plugin.SpellChecker/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/rakesh-karmaker/Flow.Launcher.Plugin.SpellChecker@main/assets/icon.png",
-        "LatestReleaseDate": "2026-04-17T06:56:57Z",
+        "LatestReleaseDate": "2026-12-18T18:07:49Z",
         "Tested": true,
-        "DateAdded": "2026-04-26T13:17:12Z"
+        "DateAdded": "2026-04-26T13:17:12Z",
+        "MinimumAppVersion": "1.19.0"
     },
     {
         "ID": "218DAC752A2E468AB3781AFAEB481CBF",
@@ -4800,6 +4872,21 @@
         "IcoPath": "https://cdn.jsdelivr.net/gh/LaShonkilla/Flow.Launcher.Plugin.QuickUninstall@main/icon.png",
         "LatestReleaseDate": "2026-08-14T17:01:43Z",
         "DateAdded": "2026-08-22T15:25:47Z"
+    },
+    {
+        "ID": "19129456989244CAA681F725C498B5B4",
+        "Name": "AssetFeed AI Detector",
+        "Description": "Check typed or copied English text for AI writing. Shows the AI-written share and the verdict.",
+        "Author": "AssetFeed",
+        "Version": "1.0.1",
+        "Language": "python",
+        "Website": "https://assetfeed.com/ai-content-detector",
+        "UrlDownload": "https://github.com/assetfeed/flow-launcher-assetfeed/releases/download/v1.0.1/Flow.Launcher.Plugin.AssetFeed.zip",
+        "UrlSourceCode": "https://github.com/assetfeed/flow-launcher-assetfeed/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/assetfeed/flow-launcher-assetfeed@main/Images/app.png",
+        "LatestReleaseDate": "2026-12-01T00:20:48Z",
+        "Tested": true,
+        "DateAdded": "2026-12-28T11:00:40Z"
     },
     {
         "ID": "3ce56a9aa2ad4ba1ab1113f012e4c31c",
