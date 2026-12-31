@@ -9,5 +9,7 @@
     "UrlDownload": "https://github.com/automatio-co/automatio-flow-launcher/releases/download/v1.0.0/Flow.Launcher.Plugin.Automatio.zip",
     "UrlSourceCode": "https://github.com/automatio-co/automatio-flow-launcher/tree/main",
     "IcoPath": "https://cdn.jsdelivr.net/gh/automatio-co/automatio-flow-launcher@main/Images/app.png",
-    "LatestReleaseDate": "2026-12-30T07:10:41Z"
+    "LatestReleaseDate": "2026-12-30T07:10:41Z",
+    "Tested": true,
+    "DateAdded": "2026-12-31T05:43:31Z"
 }
