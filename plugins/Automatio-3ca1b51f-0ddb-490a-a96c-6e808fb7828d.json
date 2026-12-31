@@ -1,0 +1,15 @@
+{
+    "ID": "3ca1b51f-0ddb-490a-a96c-6e808fb7828d",
+    "Name": "Automatio",
+    "Description": "Give a task to an AI agent, search the web and copy web pages as Markdown",
+    "Author": "Automatio",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://github.com/automatio-co/automatio-flow-launcher",
+    "UrlDownload": "https://github.com/automatio-co/automatio-flow-launcher/releases/download/v1.0.0/Flow.Launcher.Plugin.Automatio.zip",
+    "UrlSourceCode": "https://github.com/automatio-co/automatio-flow-launcher/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/automatio-co/automatio-flow-launcher@main/Images/app.png",
+    "LatestReleaseDate": "2026-12-30T07:10:41Z",
+    "Tested": true,
+    "DateAdded": "2026-12-31T05:43:31Z"
+}
