@@ -9,5 +9,7 @@
     "UrlDownload": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/releases/download/v1.2.0/Flow.Launcher.Plugin.GlazeWM.zip",
     "UrlSourceCode": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/tree/main",
     "IcoPath": "https://cdn.jsdelivr.net/gh/AtumCor/Flow.Launcher.Plugin.GlazeWM@main/icon.png",
-    "LatestReleaseDate": "2026-12-14T03:21:37Z"
+    "LatestReleaseDate": "2026-12-14T03:21:37Z",
+    "Tested": true,
+    "DateAdded": "2027-01-01T17:12:50Z"
 }
