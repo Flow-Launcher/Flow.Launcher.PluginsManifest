@@ -1,0 +1,12 @@
+{
+  "ID": "cbb35783-e1d7-44d0-ba92-cda2dd980a93",
+  "Name": "Switcheroo",
+  "Description": "List and switch open windows: t lists, t <text> filters, Alt+1..9 jumps to the Nth window",
+  "Author": "wfxiong1990",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://github.com/wfxiong1990/Flow.Launcher.Plugin.Switcheroo",
+  "UrlDownload": "https://github.com/wfxiong1990/Flow.Launcher.Plugin.Switcheroo/releases/download/v1.0.0/Flow.Launcher.Plugin.Switcheroo.zip",
+  "UrlSourceCode": "https://github.com/wfxiong1990/Flow.Launcher.Plugin.Switcheroo/tree/main",
+  "IcoPath": "https://cdn.jsdelivr.net/gh/wfxiong1990/Flow.Launcher.Plugin.Switcheroo@main/Images/app.png"
+}
