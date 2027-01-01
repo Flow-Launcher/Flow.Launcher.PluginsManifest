@@ -116,5 +116,13 @@
       "Elastic": "malicious (high confidence)"
     },
     "reason": "False positive: only Elastic flagged the scanned plugin archive"
+  },
+  {
+    "manifest_file": "FlowAppWorkbench-64EBF5D4E00B4AF089F6A6AE575D6963.json",
+    "sha256": "6bbda9b169f35c4e845d0ce9d4889bf8f60220308a4654119bdce793fcd8a9df",
+    "engine_threats": {
+      "Bkav": "W32.Malware.48B31EE1"
+    },
+    "reason": "False positive: only Bkav flagged the scanned plugin archive"
   }
 ]
