@@ -854,6 +854,19 @@
         "LatestReleaseDate": "2024-01-09T17:29:33Z"
     },
     {
+        "ID": "6F4C2B7E9A1D4C8FB3E5D7A9C1F2E4B6",
+        "Name": "Quick Open",
+        "Description": "Quick launch apps, folders and websites by custom aliases and pinyin initials",
+        "Author": "kk",
+        "Version": "1.0.0",
+        "Language": "csharp",
+        "Website": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen",
+        "UrlDownload": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen/releases/download/v1.0.0/QuickOpen-1.0.0.zip",
+        "UrlSourceCode": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen@master/src/Flow.Launcher.Plugin.QuickOpen/Images/app.png",
+        "LatestReleaseDate": "2026-12-22T07:07:59Z"
+    },
+    {
         "ID": "54dcf7b098df441ab7c2ad6b11c047cc",
         "Name": "AudioCowboy",
         "Description": "Quickly switch the default audio input/output device, and save device profiles. Type 'ac' for a menu.",
@@ -980,6 +993,19 @@
         "Tested": true,
         "DateAdded": "2023-05-18T00:44:33Z",
         "LatestReleaseDate": "2024-12-25T07:50:29Z"
+    },
+    {
+        "ID": "90C7086C-3BE5-45FE-A411-C6AF0CEBC201",
+        "Name": "GlazeWM",
+        "Description": "Search, bring and focus windows, switch workspaces, look up GlazeWM shortcuts, and stop number shortcuts clashing with Flow.",
+        "Author": "AtumCor",
+        "Version": "1.2.0",
+        "Language": "python",
+        "Website": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM",
+        "UrlDownload": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/releases/download/v1.2.0/Flow.Launcher.Plugin.GlazeWM.zip",
+        "UrlSourceCode": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/AtumCor/Flow.Launcher.Plugin.GlazeWM@main/icon.png",
+        "LatestReleaseDate": "2026-12-14T03:21:37Z"
     },
     {
         "ID": "ade0b65b-a1bc-4130-ab4b-18eb7ac9143f",
@@ -1729,6 +1755,19 @@
         "LatestReleaseDate": "2024-12-06T23:59:03Z"
     },
     {
+        "ID": "16630af1-df52-4026-be85-0a3a6b434e9d",
+        "Name": "Taskade",
+        "Description": "Search the tasks of a Taskade project and open the project",
+        "Author": "John Xie",
+        "Version": "1.0.0",
+        "Language": "python",
+        "Website": "https://github.com/johnxie/Flow.Launcher.Plugin.Taskade",
+        "UrlDownload": "https://github.com/johnxie/Flow.Launcher.Plugin.Taskade/releases/download/v1.0.0/Flow.Launcher.Plugin.Taskade.zip",
+        "UrlSourceCode": "https://github.com/johnxie/Flow.Launcher.Plugin.Taskade/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/johnxie/Flow.Launcher.Plugin.Taskade@main/Images/app.png",
+        "LatestReleaseDate": "2026-12-09T10:53:48Z"
+    },
+    {
         "ID": "2972879D-1702-48A7-BA50-CA8352A6AA74",
         "Name": "StringUtils",
         "Description": "a multi-purpose plugin that supports UUID/GUID/random string generation, base64/URL encoding and decoding",
@@ -2150,20 +2189,6 @@
         "LatestReleaseDate": "2026-09-27T11:45:50Z",
         "Tested": true,
         "DateAdded": "2026-08-31T20:43:32Z"
-    },
-    {
-        "ID": "3b42afc0d17f45b98a55e324728252be",
-        "Name": "Workflowy",
-        "Description": "Quick save items to Workflowy",
-        "Author": "BrunoLM",
-        "Version": "1.0.0",
-        "Language": "executable",
-        "Website": "https://github.com/brunolm/workflowy-wf",
-        "UrlDownload": "https://github.com/brunolm/workflowy-wf/releases/download/v1.0.0/Flow.Launcher.Plugin.WorkflowyWF.zip",
-        "UrlSourceCode": "https://github.com/brunolm/workflowy-wf",
-        "IcoPath": "https://cdn.jsdelivr.net/gh/brunolm/workflowy-wf@v1.0.0/icon.jpg",
-        "DateAdded": "2022-10-08T16:26:57Z",
-        "LatestReleaseDate": "2022-04-26T14:08:11Z"
     },
     {
         "ID": "BDC409081E7F4D879FC1FE8BC7F9D606",
@@ -2782,6 +2807,20 @@
         "IcoPath": "https://cdn.jsdelivr.net/gh/Odotocodot/VisualStudio4Flow@master/Flow.Launcher.Plugin.VisualStudio/Images/icon.png",
         "DateAdded": "2023-08-31T22:46:40Z",
         "LatestReleaseDate": "2025-10-04T12:08:43Z"
+    },
+    {
+        "ID": "6F3B2A9C-1D74-4E58-9C21-8A5E7B4D0F63",
+        "Name": "Ludex",
+        "Description": "Launch installed games and open their save, config or install folders",
+        "Author": "Gabriel Leocádio",
+        "Version": "1.0.0",
+        "Language": "csharp",
+        "Website": "https://github.com/Leocadio94/ludex",
+        "UrlDownload": "https://github.com/Leocadio94/ludex/releases/download/v1.0.0/Flow.Launcher.Plugin.Ludex-1.0.0.zip",
+        "UrlSourceCode": "https://github.com/Leocadio94/ludex/tree/main/src/FlowLauncher",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/Leocadio94/ludex@v1.0.0/src/FlowLauncher/Images/icon.png",
+        "MinimumAppVersion": "2.0.0",
+        "LatestReleaseDate": "2026-11-04T02:45:02Z"
     },
     {
         "ID": "42f63e8d-3d3d-4b4b-9e91-c6094bf240ec",
@@ -3557,6 +3596,19 @@
         "Tested": true,
         "LatestReleaseDate": "2024-02-21T18:16:22Z",
         "DateAdded": "2022-10-08T16:26:57Z"
+    },
+    {
+        "ID": "7C1F3B42-9E5A-4D2B-8F31-6A0C4E7D9B15",
+        "Name": "PiliPlus Search",
+        "Description": "在 PiliPlus（哔哩哔哩第三方客户端）中搜索。输入 bili <关键词>，回车即跳转。",
+        "Author": "许兴逸",
+        "Version": "1.0.0",
+        "Language": "csharp",
+        "Website": "https://github.com/Seng-Jik/Flow.Plugin.PiliPlusSearch",
+        "UrlDownload": "https://github.com/Seng-Jik/Flow.Plugin.PiliPlusSearch/releases/download/v1.0.0/PiliPlusSearch.zip",
+        "UrlSourceCode": "https://github.com/Seng-Jik/Flow.Plugin.PiliPlusSearch/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/Seng-Jik/Flow.Plugin.PiliPlusSearch@main/Images/app.png",
+        "LatestReleaseDate": "2026-10-08T15:32:00Z"
     },
     {
         "ID": "dd2fd217-e332-4fbd-9012-4940e08d41a7",
@@ -5535,7 +5587,9 @@
         "UrlDownload": "https://github.com/Mega-Barto/flow-spotifast/releases/download/v0.1.1/Flow-Spotifast-0.1.1.zip",
         "UrlSourceCode": "https://github.com/Mega-Barto/flow-spotifast/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/Mega-Barto/flow-spotifast@main/assets/favicon.ico",
-        "LatestReleaseDate": "2026-11-30T07:08:13Z"
+        "LatestReleaseDate": "2026-11-30T07:08:13Z",
+        "Tested": true,
+        "DateAdded": "2027-01-01T06:01:22Z"
     },
     {
         "ID": "427af2d93887868f8179665uy661c6c3",
@@ -5739,5 +5793,19 @@
         "UrlSourceCode": "https://github.com/tenmo2003/Flow.Launcher.Plugin.FreeDictionary",
         "LatestReleaseDate": "2025-12-11T07:22:30Z",
         "DateAdded": "2025-03-10T21:19:47Z"
+    },
+    {
+        "ID": "64EBF5D4E00B4AF089F6A6AE575D6963",
+        "Name": "FlowAppWorkbench",
+        "Description": "Browse installed and portable Windows apps in a customizable grid with categories, favorites, and Pinyin search.",
+        "Author": "911Liam",
+        "Version": "0.6.19",
+        "Language": "csharp",
+        "Website": "https://github.com/911Liam/flow-workbench",
+        "UrlDownload": "https://github.com/911Liam/flow-workbench/releases/download/v0.6.19/FlowAppWorkbench-0.6.19-win-x64.zip",
+        "UrlSourceCode": "https://github.com/911Liam/flow-workbench/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/911Liam/flow-workbench@v0.6.19/workbench.png",
+        "MinimumAppVersion": "2.0.0",
+        "LatestReleaseDate": "2026-12-15T10:01:45Z"
     }
 ]
