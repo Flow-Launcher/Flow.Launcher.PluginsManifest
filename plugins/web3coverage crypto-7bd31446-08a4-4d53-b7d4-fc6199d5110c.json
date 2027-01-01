@@ -1,0 +1,12 @@
+{
+    "ID": "7bd31446-08a4-4d53-b7d4-fc6199d5110c",
+    "Name": "web3coverage crypto",
+    "Description": "Crypto prices and news from web3coverage. Type crypto btc for a price or crypto news for headlines.",
+    "Author": "web3coverage",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://web3coverage.com/?utm_source=flowlauncher&utm_medium=addon",
+    "UrlDownload": "https://github.com/web3coverage/Flow.Launcher.Plugin.web3coverage/releases/download/v1.0.0/web3coverage-flowlauncher-1.0.0.zip",
+    "UrlSourceCode": "https://github.com/web3coverage/Flow.Launcher.Plugin.web3coverage/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/web3coverage/Flow.Launcher.Plugin.web3coverage@main/images/icon.png"
+}
