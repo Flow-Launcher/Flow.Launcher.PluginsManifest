@@ -1,0 +1,12 @@
+{
+        "ID": "8b7d4c19-3e4a-4f1b-9c2d-7a6e5b4c3d2e",
+        "Name": "Movoa AI Video",
+        "Description": "Generate AI video clips with synchronized sound via Movoa directly from Flow Launcher.",
+        "Author": "Movoa",
+        "Version": "1.0.0",
+        "Language": "python",
+        "Website": "https://movoa.ai/",
+        "UrlDownload": "https://github.com/sonyadennisubno4-oss/Flow.Launcher.Plugin.Movoa/releases/download/v1.0.0/Flow.Launcher.Plugin.Movoa.zip",
+        "UrlSourceCode": "https://github.com/sonyadennisubno4-oss/Flow.Launcher.Plugin.Movoa/tree/main",
+        "IcoPath": "https://cdn.jsdelivr.net/gh/sonyadennisubno4-oss/Flow.Launcher.Plugin.Movoa@main/icon.png"
+    }
