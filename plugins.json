@@ -864,7 +864,8 @@
         "UrlDownload": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen/releases/download/v1.0.0/QuickOpen-1.0.0.zip",
         "UrlSourceCode": "https://github.com/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen",
         "IcoPath": "https://cdn.jsdelivr.net/gh/KSPMKL340858142/Flow.Launcher.Plugin.QuickOpen@master/src/Flow.Launcher.Plugin.QuickOpen/Images/app.png",
-        "LatestReleaseDate": "2026-12-22T07:07:59Z"
+        "LatestReleaseDate": "2026-12-22T07:07:59Z",
+        "DateAdded": "2027-01-01T17:12:49Z"
     },
     {
         "ID": "54dcf7b098df441ab7c2ad6b11c047cc",
@@ -1005,7 +1006,9 @@
         "UrlDownload": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/releases/download/v1.2.0/Flow.Launcher.Plugin.GlazeWM.zip",
         "UrlSourceCode": "https://github.com/AtumCor/Flow.Launcher.Plugin.GlazeWM/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/AtumCor/Flow.Launcher.Plugin.GlazeWM@main/icon.png",
-        "LatestReleaseDate": "2026-12-14T03:21:37Z"
+        "LatestReleaseDate": "2026-12-14T03:21:37Z",
+        "Tested": true,
+        "DateAdded": "2027-01-01T17:12:50Z"
     },
     {
         "ID": "ade0b65b-a1bc-4130-ab4b-18eb7ac9143f",
@@ -1765,7 +1768,9 @@
         "UrlDownload": "https://github.com/johnxie/Flow.Launcher.Plugin.Taskade/releases/download/v1.0.0/Flow.Launcher.Plugin.Taskade.zip",
         "UrlSourceCode": "https://github.com/johnxie/Flow.Launcher.Plugin.Taskade/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/johnxie/Flow.Launcher.Plugin.Taskade@main/Images/app.png",
-        "LatestReleaseDate": "2026-12-09T10:53:48Z"
+        "LatestReleaseDate": "2026-12-09T10:53:48Z",
+        "Tested": true,
+        "DateAdded": "2027-01-01T17:12:50Z"
     },
     {
         "ID": "2972879D-1702-48A7-BA50-CA8352A6AA74",
@@ -2820,7 +2825,8 @@
         "UrlSourceCode": "https://github.com/Leocadio94/ludex/tree/main/src/FlowLauncher",
         "IcoPath": "https://cdn.jsdelivr.net/gh/Leocadio94/ludex@v1.0.0/src/FlowLauncher/Images/icon.png",
         "MinimumAppVersion": "2.0.0",
-        "LatestReleaseDate": "2026-11-04T02:45:02Z"
+        "LatestReleaseDate": "2026-11-04T02:45:02Z",
+        "DateAdded": "2027-01-01T17:12:49Z"
     },
     {
         "ID": "42f63e8d-3d3d-4b4b-9e91-c6094bf240ec",
@@ -3608,7 +3614,8 @@
         "UrlDownload": "https://github.com/Seng-Jik/Flow.Plugin.PiliPlusSearch/releases/download/v1.0.0/PiliPlusSearch.zip",
         "UrlSourceCode": "https://github.com/Seng-Jik/Flow.Plugin.PiliPlusSearch/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/Seng-Jik/Flow.Plugin.PiliPlusSearch@main/Images/app.png",
-        "LatestReleaseDate": "2026-10-08T15:32:00Z"
+        "LatestReleaseDate": "2026-10-08T15:32:00Z",
+        "DateAdded": "2027-01-01T17:12:49Z"
     },
     {
         "ID": "dd2fd217-e332-4fbd-9012-4940e08d41a7",
@@ -5524,13 +5531,13 @@
         "Name": "Automatio",
         "Description": "Give a task to an AI agent, search the web and copy web pages as Markdown",
         "Author": "Automatio",
-        "Version": "1.0.0",
+        "Version": "1.1.0",
         "Language": "python",
         "Website": "https://github.com/automatio-co/automatio-flow-launcher",
-        "UrlDownload": "https://github.com/automatio-co/automatio-flow-launcher/releases/download/v1.0.0/Flow.Launcher.Plugin.Automatio.zip",
+        "UrlDownload": "https://github.com/automatio-co/automatio-flow-launcher/releases/download/v1.1.0/Flow.Launcher.Plugin.Automatio.zip",
         "UrlSourceCode": "https://github.com/automatio-co/automatio-flow-launcher/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/automatio-co/automatio-flow-launcher@main/Images/app.png",
-        "LatestReleaseDate": "2026-12-30T07:10:41Z",
+        "LatestReleaseDate": "2027-01-01T23:05:41Z",
         "Tested": true,
         "DateAdded": "2026-12-31T05:43:31Z"
     },
@@ -5806,6 +5813,7 @@
         "UrlSourceCode": "https://github.com/911Liam/flow-workbench/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/911Liam/flow-workbench@v0.6.19/workbench.png",
         "MinimumAppVersion": "2.0.0",
-        "LatestReleaseDate": "2026-12-15T10:01:45Z"
+        "LatestReleaseDate": "2026-12-15T10:01:45Z",
+        "DateAdded": "2027-01-01T17:12:50Z"
     }
 ]
