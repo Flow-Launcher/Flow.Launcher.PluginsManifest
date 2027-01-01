@@ -1,0 +1,14 @@
+{
+    "ID": "3f1c6a8e2b7d4e59a0c4d7b61e9f2a35",
+    "Name": "Tailscale",
+    "Description": "Bring the Tailscale tunnel up or down",
+    "Author": "flooxo",
+    "Version": "1.0.0",
+    "Language": "csharp",
+    "Website": "https://github.com/flooxo/Flow.Launcher.Plugin.Tailscale",
+    "UrlDownload": "https://github.com/flooxo/Flow.Launcher.Plugin.Tailscale/releases/download/v1.0.0/Flow.Launcher.Plugin.Tailscale.zip",
+    "UrlSourceCode": "https://github.com/flooxo/Flow.Launcher.Plugin.Tailscale/tree/master",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/flooxo/Flow.Launcher.Plugin.Tailscale@master/Flow.Launcher.Plugin.Tailscale/Images/tailscale.png",
+    "LatestReleaseDate": "2026-12-09T18:45:32Z",
+    "DateAdded": "2026-12-31T14:08:13Z"
+}
