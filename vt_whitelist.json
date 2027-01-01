@@ -8,14 +8,6 @@
     "reason": "Low detection (1)"
   },
   {
-    "manifest_file": "Hacker News-140f3da0-7d14-4b20-b897-b4cb155fec2d.json",
-    "sha256": "b67a61c2eb54b152735dd41ccfedd6bfdf003dbbb3229815c81f3bd755508e80",
-    "engine_threats": {
-      "Bkav": "W32.Malware.7912D208"
-    },
-    "reason": "Low detection (1)"
-  },
-  {
     "manifest_file": "Lively Wallpaper Controller-5C310C539BFF4F47BA15D01AF0173032.json",
     "sha256": "f46af3b0a6946be5108c0739b7bb474732509280b00ff6bb27c1ef706f6b6afd",
     "engine_threats": {
