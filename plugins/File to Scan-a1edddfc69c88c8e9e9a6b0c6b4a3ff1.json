@@ -1,0 +1,12 @@
+{
+  "ID": "a1edddfc69c88c8e9e9a6b0c6b4a3ff1",
+  "Name": "File to Scan",
+  "Description": "Turn PDFs, images and text into scans offline. Preview paper effects, add watermarks and export a PDF or page images.",
+  "Author": "tangpan360",
+  "Version": "1.0.0",
+  "Language": "javascript",
+  "Website": "https://github.com/tangpan360/Flow.Launcher.Plugin.FileToScan",
+  "UrlDownload": "https://github.com/tangpan360/Flow.Launcher.Plugin.FileToScan/releases/download/v1.0.0/Flow.Launcher.Plugin.FileToScan.zip",
+  "UrlSourceCode": "https://github.com/tangpan360/Flow.Launcher.Plugin.FileToScan/tree/main",
+  "IcoPath": "https://cdn.jsdelivr.net/gh/tangpan360/Flow.Launcher.Plugin.FileToScan@main/icon.png"
+}
