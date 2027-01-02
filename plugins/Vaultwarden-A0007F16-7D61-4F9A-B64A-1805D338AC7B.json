@@ -1,0 +1,13 @@
+{
+    "ID": "A0007F16-7D61-4F9A-B64A-1805D338AC7B",
+    "Name": "Vaultwarden",
+    "Description": "Search your own Vaultwarden vaults (unofficial, read-only)",
+    "Author": "mixmix99",
+    "Version": "26.1229.0",
+    "Language": "csharp",
+    "Website": "https://github.com/mixmix99/flow-launcher-vaultwarden",
+    "UrlDownload": "https://github.com/mixmix99/flow-launcher-vaultwarden/releases/download/v26.1229.0/Flow.Launcher.Plugin.Vaultwarden.zip",
+    "UrlSourceCode": "https://github.com/mixmix99/flow-launcher-vaultwarden/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/mixmix99/flow-launcher-vaultwarden@main/Flow.Launcher.Plugin.Vaultwarden/Images/icon.png",
+    "MinimumAppVersion": "2.0.0"
+}
