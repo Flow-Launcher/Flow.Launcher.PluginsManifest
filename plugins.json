@@ -1557,7 +1557,8 @@
         "UrlSourceCode": "https://github.com/JeongHoeMin/Flow.Launcher.Plugin.NaverMapSearch",
         "IcoPath": "https://cdn.jsdelivr.net/gh/JeongHoeMin/Flow.Launcher.Plugin.NaverMapSearch@v1.0.0/src/Flow.Launcher.Plugin.NaverMapSearch/Images/icon.png",
         "MinimumAppVersion": "2.1.4",
-        "LatestReleaseDate": "2026-09-22T09:01:38Z"
+        "LatestReleaseDate": "2026-09-22T09:01:38Z",
+        "DateAdded": "2027-01-02T13:18:25Z"
     },
     {
         "ID": "0F43C966617C4817B1BEC29DCC8E5A69",
@@ -4852,13 +4853,15 @@
         "Name": "FlowBattery",
         "Description": "A lightweight plugin for displaying battery level, battery health, charging status, and energy saver status.",
         "Author": "RunicBase",
-        "Version": "1.0.0",
+        "Version": "1.2.2",
         "Language": "csharp",
         "Website": "https://github.com/RunicBase/Flow.Launcher.Plugin.FlowBattery",
-        "UrlDownload": "https://github.com/RunicBase/Flow.Launcher.Plugin.FlowBattery/releases/download/v1.0.0/Flow.Launcher.Plugin.FlowBattery.zip",
+        "UrlDownload": "https://github.com/RunicBase/Flow.Launcher.Plugin.FlowBattery/releases/download/v1.2.2/Flow.Launcher.Plugin.FlowBattery.zip",
         "UrlSourceCode": "https://github.com/RunicBase/Flow.Launcher.Plugin.FlowBattery/tree/main",
         "IcoPath": "https://cdn.jsdelivr.net/gh/RunicBase/Flow.Launcher.Plugin.FlowBattery@v1.0.0/Flow.Launcher.Plugin.FlowBattery/Images/icon.png",
-        "MinimumAppVersion": "2.0.0"
+        "MinimumAppVersion": "2.0.0",
+        "DateAdded": "2027-01-02T13:18:25Z",
+        "LatestReleaseDate": "2026-12-12T14:31:03Z"
     },
     {
         "ID": "bb3ca236-f416-46d5-b88b-597748c33dce",
