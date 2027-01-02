@@ -9,5 +9,6 @@
     "UrlDownload": "https://github.com/RunicBase/Flow.Launcher.Plugin.FlowBattery/releases/download/v1.0.0/Flow.Launcher.Plugin.FlowBattery.zip",
     "UrlSourceCode": "https://github.com/RunicBase/Flow.Launcher.Plugin.FlowBattery/tree/main",
     "IcoPath": "https://cdn.jsdelivr.net/gh/RunicBase/Flow.Launcher.Plugin.FlowBattery@v1.0.0/Flow.Launcher.Plugin.FlowBattery/Images/icon.png",
-    "MinimumAppVersion": "2.0.0"
+    "MinimumAppVersion": "2.0.0",
+    "DateAdded": "2027-01-02T13:18:25Z"
 }
