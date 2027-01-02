@@ -1,0 +1,12 @@
+{
+    "ID": "d918ccf7-e09f-4d8b-b8c5-68da6942ecbf",
+    "Name": "SupaBird",
+    "Description": "Save a social media post as a draft, schedule it, and see your next scheduled posts",
+    "Author": "SupaBird",
+    "Version": "1.0.0",
+    "Language": "python",
+    "Website": "https://github.com/Farid18baku/Flow.Launcher.Plugin.SupaBird",
+    "UrlDownload": "https://github.com/Farid18baku/Flow.Launcher.Plugin.SupaBird/releases/download/v1.0.0/Flow.Launcher.Plugin.SupaBird.zip",
+    "UrlSourceCode": "https://github.com/Farid18baku/Flow.Launcher.Plugin.SupaBird/tree/main",
+    "IcoPath": "https://cdn.jsdelivr.net/gh/Farid18baku/Flow.Launcher.Plugin.SupaBird@main/Images/icon.png"
+}
